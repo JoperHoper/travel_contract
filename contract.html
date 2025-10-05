@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Travel Buddy Contract</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Baloo+2&display=swap"
+      rel="stylesheet"
+    />
+    <link href="contract.css" rel="stylesheet" />
+  </head>
+  <body class="min-h-screen flex flex-col items-center p-4 sm:p-6">
+    <div class="text-center mb-6">
+      <div
+        class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-2"
+      >
+        <!-- Left image placeholder -->
+        <img
+          src="images/samyang_1.png"
+          alt="Samyang"
+          class="lg:w-20 lg:h-20 sm:w-15 sm:h-12"
+        />
+        <h1
+          class="text-3xl sm:text-5xl font-bold text-pink-600 text-center"
+          style="font-family: 'Fredoka One', cursive"
+        >
+          Travel Buddy Contract
+        </h1>
+        <!-- Right image placeholder -->
+        <img
+          src="images/samyang_2.png"
+          alt="Samyang"
+          class="lg:w-25 lg:h-20 sm:w-18 sm:h-12"
+        />
+      </div>
+      <p class="text-lg sm:text-xl text-gray-700">
+        Hangul 2025 Pact for smooth adventure!
+      </p>
+    </div>
+
+    <!-- Cartoon mascot -->
+    <div class="mb-4">
+      <img
+        src="images/IMG_0748.PNG"
+        alt="Characters"
+        class="lg:w-40 sm:w-28 mx-auto"
+      />
+    </div>
+
+    <!-- Contract Paper -->
+    <div class="contract-paper max-w-xl w-full">
+      <h2 class="text-2xl sm:text-3xl font-semibold text-yellow-700 mb-4">
+        Our Terms ✨
+      </h2>
+      <ul class="list-decimal list-inside space-y-2 text-gray-800">
+        <li>Basic manners and respect</li>
+        <li>No blaming when getting lost (It’s everyone’s first time there)</li>
+        <li>Safety first, regardless of your current emotional state</li>
+        <li>
+          Problem solving rather than blaming (The other party probably felt
+          worst than you)
+        </li>
+        <li>If uncomfortable about a decision, speak up.</li>
+        <li>Use coin flip to decide in situations</li>
+        <li>Rest stops are valid!</li>
+        <li>Ask before posting unflattering photos</li>
+        <li>If one party falls sick, no blaming, shift plans around</li>
+        <li>Step in to fill in different roles and support one another</li>
+        <li>Get ready by the agreed timing</li>
+        <li>If one shops, the other can wander around instead of waiting</li>
+        <li>If one gets cranky or hungry, solve with food first</li>
+      </ul>
+
+      <!-- Stamp Section -->
+      <div class="mt-8 text-center">
+        <p class="text-gray-600 mb-3 text-sm sm:text-base">
+          Each buddy, please stamp to acknowledge 📜
+        </p>
+        <div
+          class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-10"
+        >
+          <div class="stamp" data-name="Jo">STAMP <span>Jo</span></div>
+          <div class="stamp" data-name="Lebelle">
+            STAMP <span>Lebelle</span>
+          </div>
+        </div>
+        <div
+          id="ack-messages"
+          class="mt-4 space-y-1 text-sm sm:text-base"
+        ></div>
+      </div>
+    </div>
+
+    <script src="contract.js"></script>
+  </body>
+</html>
